@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Jaybees Confectionery">
+  <defs>
+    <linearGradient id="g600" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B1B14" />
+      <stop offset="100%" stop-color="#4A3226" />
+    </linearGradient>
+    <pattern id="p600" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="13" cy="13" r="1.1" fill="#E8C77A" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g600)" />
+  <rect width="1200" height="630" fill="url(#p600)" />
+  
+<g transform="translate(600.0,264.59999999999997) scale(3.3157894736842106)" fill="none" stroke="#E8C77A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+  <path d="M-28,10 L-28,26 Q0,34 28,26 L28,10" />
+  <path d="M-28,10 Q0,18 28,10" />
+  <path d="M-20,-6 L-20,10 M0,-6 L0,10 M20,-6 L20,10" />
+  <path d="M-24,-6 Q-24,-12 -20,-12 Q-16,-12 -16,-6 Z" />
+  <path d="M-4,-6 Q-4,-12 0,-12 Q4,-12 4,-6 Z" />
+  <path d="M16,-6 Q16,-12 20,-12 Q24,-12 24,-6 Z" />
+  <path d="M-20,-16 q1,-6 0,-9 M0,-16 q1,-6 0,-9 M20,-16 q1,-6 0,-9" />
+</g>
+
+  <text x="50%" y="391" text-anchor="middle" font-family="Georgia, serif" font-size="38" fill="#E8C77A" opacity="0.85" font-weight="600">Jaybees Confectionery</text>
+  <text x="50%" y="441" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#E8C77A" opacity="0.6">Bespoke cakes & pastries</text>
+  <circle cx="19.7" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="57.1" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="94.6" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="132.0" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="169.4" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="206.9" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="244.3" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="281.8" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="319.2" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="356.6" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="394.1" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="431.5" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="469.0" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="506.4" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="543.8" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="581.3" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="618.7" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="656.2" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="693.6" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="731.0" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="768.5" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="805.9" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="843.4" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="880.8" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="918.2" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="955.7" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="993.1" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="1030.6" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="1068.0" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="1105.4" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="1142.9" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+<circle cx="1180.3" cy="607.0" r="14.4" fill="#E8C77A" opacity="0.35"/>
+</svg>

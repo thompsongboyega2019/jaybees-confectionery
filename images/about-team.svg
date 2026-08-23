@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-label="Our Team">
+  <defs>
+    <linearGradient id="g202" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B1B14" />
+      <stop offset="100%" stop-color="#4A3226" />
+    </linearGradient>
+    <pattern id="p202" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="13" cy="13" r="1.1" fill="#E8C77A" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="620" fill="url(#g202)" />
+  <rect width="900" height="620" fill="url(#p202)" />
+  
+<g transform="translate(450.0,260.4) scale(3.263157894736842)" fill="none" stroke="#E8C77A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+  <path d="M-28,10 L-28,26 Q0,34 28,26 L28,10" />
+  <path d="M-28,10 Q0,18 28,10" />
+  <path d="M-20,-6 L-20,10 M0,-6 L0,10 M20,-6 L20,10" />
+  <path d="M-24,-6 Q-24,-12 -20,-12 Q-16,-12 -16,-6 Z" />
+  <path d="M-4,-6 Q-4,-12 0,-12 Q4,-12 4,-6 Z" />
+  <path d="M16,-6 Q16,-12 20,-12 Q24,-12 24,-6 Z" />
+  <path d="M-20,-16 q1,-6 0,-9 M0,-16 q1,-6 0,-9 M20,-16 q1,-6 0,-9" />
+</g>
+
+  <text x="50%" y="384" text-anchor="middle" font-family="Georgia, serif" font-size="29" fill="#E8C77A" opacity="0.85" font-weight="600">Our Team</text>
+  <text x="50%" y="422" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#E8C77A" opacity="0.6">Team at work in the kitchen</text>
+  <circle cx="14.8" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="42.8" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="70.9" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="99.0" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="127.1" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="155.2" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="183.2" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="211.3" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="239.4" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="267.5" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="295.6" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="323.6" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="351.7" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="379.8" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="407.9" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="436.0" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="464.0" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="492.1" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="520.2" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="548.3" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="576.4" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="604.4" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="632.5" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="660.6" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="688.7" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="716.8" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="744.8" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="772.9" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="801.0" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="829.1" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="857.2" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+<circle cx="885.2" cy="602.7" r="10.8" fill="#E8C77A" opacity="0.35"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 700" width="700" height="700" role="img" aria-label="Wedding Cake">
+  <defs>
+    <linearGradient id="g101" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E7B4BA" />
+      <stop offset="100%" stop-color="#F3D4D7" />
+    </linearGradient>
+    <pattern id="p101" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="13" cy="13" r="1.1" fill="#2B1B14" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="700" height="700" fill="url(#g101)" />
+  <rect width="700" height="700" fill="url(#p101)" />
+  
+<g transform="translate(350.0,294.0) scale(3.6842105263157894)" fill="none" stroke="#2B1B14" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+  <path d="M-28,10 L-28,26 Q0,34 28,26 L28,10" />
+  <path d="M-28,10 Q0,18 28,10" />
+  <path d="M-20,-6 L-20,10 M0,-6 L0,10 M20,-6 L20,10" />
+  <path d="M-24,-6 Q-24,-12 -20,-12 Q-16,-12 -16,-6 Z" />
+  <path d="M-4,-6 Q-4,-12 0,-12 Q4,-12 4,-6 Z" />
+  <path d="M16,-6 Q16,-12 20,-12 Q24,-12 24,-6 Z" />
+  <path d="M-20,-16 q1,-6 0,-9 M0,-16 q1,-6 0,-9 M20,-16 q1,-6 0,-9" />
+</g>
+
+  <text x="50%" y="434" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#2B1B14" opacity="0.85" font-weight="600">Wedding Cake</text>
+  <text x="50%" y="463" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2B1B14" opacity="0.6">Floral wedding cake detail</text>
+  <circle cx="11.5" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="33.3" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="55.2" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="77.0" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="98.8" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="120.7" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="142.5" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="164.4" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="186.2" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="208.0" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="229.9" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="251.7" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="273.6" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="295.4" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="317.2" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="339.1" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="360.9" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="382.8" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="404.6" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="426.4" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="448.3" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="470.1" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="492.0" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="513.8" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="535.6" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="557.5" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="579.3" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="601.2" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="623.0" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="644.8" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="666.7" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+<circle cx="688.5" cy="686.6" r="8.4" fill="#2B1B14" opacity="0.35"/>
+</svg>

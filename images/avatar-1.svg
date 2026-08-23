@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160" role="img" aria-label="">
+  <defs>
+    <linearGradient id="g500" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A2E3A" />
+      <stop offset="100%" stop-color="#A85361" />
+    </linearGradient>
+    <pattern id="p500" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="13" cy="13" r="1.1" fill="#FBF5EC" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="160" height="160" fill="url(#g500)" />
+  <rect width="160" height="160" fill="url(#p500)" />
+  
+<g transform="translate(80.0,67.2) scale(0.8421052631578947)" fill="none" stroke="#FBF5EC" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.55">
+  <path d="M-28,10 L-28,26 Q0,34 28,26 L28,10" />
+  <path d="M-28,10 Q0,18 28,10" />
+  <path d="M-20,-6 L-20,10 M0,-6 L0,10 M20,-6 L20,10" />
+  <path d="M-24,-6 Q-24,-12 -20,-12 Q-16,-12 -16,-6 Z" />
+  <path d="M-4,-6 Q-4,-12 0,-12 Q4,-12 4,-6 Z" />
+  <path d="M16,-6 Q16,-12 20,-12 Q24,-12 24,-6 Z" />
+  <path d="M-20,-16 q1,-6 0,-9 M0,-16 q1,-6 0,-9 M20,-16 q1,-6 0,-9" />
+</g>
+
+  <text x="50%" y="99" text-anchor="middle" font-family="Georgia, serif" font-size="14" fill="#FBF5EC" opacity="0.85" font-weight="600"></text>
+  <text x="50%" y="117" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#FBF5EC" opacity="0.6"></text>
+  <circle cx="7.2" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="17.6" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="28.0" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="38.4" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="48.8" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="59.2" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="69.6" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="80.0" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="90.4" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="100.8" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="111.2" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="121.6" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="132.0" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="142.4" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+<circle cx="152.8" cy="153.6" r="4.0" fill="#FBF5EC" opacity="0.35"/>
+</svg>
